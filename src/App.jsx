@@ -17,11 +17,12 @@ function App() {
       <HeroMain />
       <HeroGradient />
       <SubHeroMain />
-      {/* <AboutMeMain /> */}
+      <AboutMeMain />
       {/* <SkillsMain /> */}
       <SubSkills />
+      <ProjectsMain />
       {/* <ExperienceMain /> */}
-      {/* <ProjectsMain /> */}
+
       <ContactMeMain />
       <FooterMain />
     </main>

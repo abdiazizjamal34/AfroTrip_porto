@@ -18,9 +18,9 @@ const HeroImage = () => {
         initial={{ x: 0 }}
         animate={{ x: "-300%" }} // Slide through all images
         transition={{
-          duration: 10, // Adjust duration for smoother sliding
+          duration: 110, // Adjust duration for smoother sliding
           ease: "easeInOut",
-          // repeat: none,
+          repeat: Infinity,
         }}
       >
         {images.map((src, index) => (
@@ -34,11 +34,11 @@ const HeroImage = () => {
             }}
           >
             {/* Uncomment if you want to use <img> tags instead of background images */}
-            <img
+            {/* <img
               src={src}
               alt={`Slide ${index + 1}`}
               className="w-auto h-auto md:max-w-[570px] sm:max-w-[380px] absolute bottom-[0px] z-10 left-[50%] -translate-x-[50%]"
-            />
+            /> */}
           </div>
         ))}
       </motion.div>
