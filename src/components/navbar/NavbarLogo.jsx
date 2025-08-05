@@ -1,12 +1,12 @@
 const NavbarLogo = () => {
   return (
-    <div>
-      <h1 className="text-black  text-2xl sm:hidden md:block">
-       Afro Trip Express
-      </h1>
-      <h1 className="text-white font-special font-extrabold text-4xl md:hidden sm:block">
-        AJ
-      </h1>
+    <div  className="flex items-center gap-2">
+ <img
+              src=  "/images/logo.png"
+              alt="Logo"
+             className="w-22 h-12  "
+            />      
+      
     </div>
   );
 };

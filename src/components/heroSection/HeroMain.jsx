@@ -1,16 +1,13 @@
+import HeroImage from "./HeroImage";
 import HeroText from "./HeroText";
 
 const HeroMain = () => {
   return (
     <div
-      className="relative w-full h-screen bg-cover bg-center"
-      style={{
-        backgroundImage: `url('/images/HexaPic.png')`, // Ensure this path is correct
-        backgroundSize: "cover",
-        backgroundPosition: "center",
-        backgroundRepeat: "no-repeat",
-      }}
+      className="relative flex flex-col items-center justify-center h-screen bg-gradient-to-b from-blue-500 to-blue-800 text-white"
+      // style={{ backgroundImage: "url('/images/background.jpg')", backgroundSize: "cover" }}
     >
+      <HeroImage/>
       <div className="absolute inset-0 flex flex-col justify-center items-center">
         <HeroText />
       </div>
