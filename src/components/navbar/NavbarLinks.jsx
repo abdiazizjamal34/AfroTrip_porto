@@ -2,9 +2,9 @@ import { Link } from "react-scroll";
 
 const links = [
   { link: "About Us", section: "about" },
-  { link: "Service", section: "skills" },
+  { link: "flights", section: "skills" },
   { link: "Experience", section: "experience" },
-  { link: "Hotels", section: "projects" },
+  { link: "Service", section: "projects" },
   { link: "Contact", section: "contact" },
 ];
 

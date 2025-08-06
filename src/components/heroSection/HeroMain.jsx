@@ -5,7 +5,7 @@ const HeroMain = () => {
   return (
     <div
       className="relative flex flex-col items-center justify-center bg-gradient-to-b from-blue-500 to-blue-800 text-white"
-      style={{ height: "49rem" }}
+      style={{ height: "49rem", backgroundAttachment: "scroll" }}
     >
       <HeroImage/>
       <div className="absolute inset-0 flex flex-col justify-center items-center">

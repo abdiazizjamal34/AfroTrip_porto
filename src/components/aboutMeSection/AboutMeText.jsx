@@ -23,7 +23,7 @@ const AboutMeText = () => {
           to="projects"
           className="cursor-pointer text-blue  hover:text-cyan transition-all duration-500"
         >
-          My Projects
+         Our services
         </Link>
       </button>
     </div>
