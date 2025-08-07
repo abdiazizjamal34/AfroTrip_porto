@@ -12,12 +12,11 @@ import { PiWhatsappLogoBold } from "react-icons/pi";
 
 const FooterMain = () => {
   const quickLinks = [
-    { name: "Home", section: "home" },
     { name: "About Us", section: "about" },
-    { name: "Testimonials", section: "testimonials" },
-    { name: "About Ethiopia", section: "ethiopia" },
-    { name: "Travel Info", section: "travel" },
-    { name: "Contact Us", section: "contact" },
+  { name: "flights", section: "subkills" },
+  { name: "Experience", section: "experience" },
+  { name: "Service", section: "projects" },
+  { name: "Contact", section: "contact" },
   ];
 
   const tourLinks = [
